@@ -1,0 +1,7 @@
+playwright==1.42.0
+pytest==8.0.0
+pytest-playwright==0.4.4
+pytest-xdist==3.5.0          # For parallel execution
+python-dotenv==1.0.1
+allure-pytest==2.13.2         # Advanced reporting
+pillow==10.2.0               # For visual testing pixel matching
